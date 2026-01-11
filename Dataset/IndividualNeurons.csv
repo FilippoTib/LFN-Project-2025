@@ -1,0 +1,398 @@
+Neuron,Meaning,Lineage,Description,Classification
+ADAL,Anterior Process from Deirid Commissure A Left,AB plapaaaapp,Ring interneuron,s
+ADAR,Anterior Process from Deirid Commissure A Right,AB prapaaaapp,Ring interneuron,s
+ADEL,Anterior DEirid Neuron Left,AB plapaaaapa,"Anterior deirid, sensory neuron",s
+ADER,Anterior DEirid Neuron Right,AB prapaaaapa,"Anterior deirid, sensory neuron",s
+ADFL,Amphid Dual Ciliated Ending F Left,AB alpppppaa,Amphid neuron,s
+ADFR,Amphid Dual Ciliated Ending F Right,AB praaappaa,Amphid neuron,s
+ADLL,Amphid Dual Ciliated Ending L Left,AB alppppaad,Amphid neuron,s
+ADLR,Amphid Dual Ciliated Ending L Right,AB praaapaad,Amphid neuron,s
+AFDL,Amphid Finger-like Endings D  Left,AB alpppapav,Amphid finger cell,s
+AFDR,Amphid Finger-like Endings D Right,AB praaaapav,Amphid finger cell,s
+AIAL,Anterior  Interneuron A Left,AB plppaappa,Amphid interneuron,i
+AIAR,Anterior  Interneuron A Right,AB prppaappa,Amphid interneuron,i
+AIBL,Anterior Interneuron B Left,AB plaapappa,Amphid interneuron,i
+AIBR,Anterior Interneuron B Right,AB praapappa,Amphid interneuron,i
+AIML,Anterior Interneuron M Left,AB plpaapppa,Ring interneuron,i
+AIMR,Anterior Interneuron M Right,AB prpaapppa,Ring interneuron,i
+AINL,Anterior  Interneuron N Left,AB alaaaalal,Ring interneuron,i
+AINR,Anterior  Interneuron N Right,AB alaapaaar,Ring interneuron,i
+AIYL,Anterior  Interneuron Y Left,AB plpapaaap,Amphid interneuron,i
+AIYR,Anterior  Interneuron Y Right,AB prpapaaap,Amphid interneuron,i
+AIZL,Anterior Interneuron Z Left,AB plapaaapav,Amphid interneuron,i
+AIZR,Anterior Interneuron Z Right,AB prapaaapav,Amphid interneuron,i
+ALA,Anterior Lateral Neuron A,AB alapppaaa,"Neuron, sends processes laterally and along dorsal cord",is
+ALML,Anterior Lateral Microtubule Neuron Left,AB arppaappa,Anterior lateral microtubule cell,s
+ALMR,Anterior Lateral Microtubule Neuron Right,AB arpppappa,Anterior lateral microtubule cell,s
+ALNL,Anterior Lateral Neuron N  Left,AB plapappppap,Neuron associated with ALM,s
+ALNR,Anterior Lateral Neuron N Right,AB prapappppap,Neuron associated with ALM,s
+AQR,"Anterior, Q-cell Derived Receptor",QR.ap,"Neuron, basal body. not part of a sensillum, projects into ring",s
+AS1,A-type Short Motor Neuron 1,P1.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS2,A-type Short Motor Neuron 2,P2.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS3,A-type Short Motor Neuron 3,P3.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS4,A-type Short Motor Neuron 4,P4.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS5,A-type Short Motor Neuron 5,P5.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS6,A-type Short Motor Neuron 6,P6.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS7,A-type Short Motor Neuron 7,P7.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS8,A-type Short Motor Neuron 8,P8.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS9,A-type Short Motor Neuron 9,P9.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS10,A-type Short Motor Neuron 10,P10.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+AS11,A-type Short Motor Neuron 11,P11.apa,"Ventral cord motor neuron, innervates dorsal muscles, no ventral counterpart",m
+ASEL,Amphid Single Cilium E Left,AB alppppppaa,"Amphid neurons, single ciliated endings",s
+ASER,Amphid Single Cilium E Right,AB praaapppaa,"Amphid neurons, single ciliated endings",s
+ASGL,Amphid Single Cilium G Left,AB plaapapap,"Amphid neurons, single ciliated endings",s
+ASGR,Amphid Single Cilium G Right,AB praapapap,"Amphid neurons, single ciliated endings",s
+ASHL,Amphid Single Cilium H Left,AB plpaappaa,"Amphid neurons, single ciliated endings",s
+ASHR,Amphid Single Cilium H Right,AB prpaappaa,"Amphid neurons, single ciliated endings",s
+ASIL,Amphid Single Cilium I Left,AB plaapapppa,"Amphid neurons, single ciliated endings",s
+ASIR,Amphid Single Cilium I Right,AB praapapppa,"Amphid neurons, single ciliated endings",s
+ASJL,Amphid Single Cilium J Left,AB alpppppppa,"Amphid neurons, single ciliated endings",s
+ASJR,Amphid Single Cilium J Right,AB praaappppa,"Amphid neurons, single ciliated endings",s
+ASKL,Amphid Single Cilium K Left,AB alpppapppa,"Amphid neurons, single ciliated endings",s
+ASKR,Amphid Single Cilium K Right,AB praaaapppa,"Amphid neurons, single ciliated endings",s
+AUAL,Amphid-associated Unknown Receptor A Left,AB alpppppppp,"Neuron, process runs with amphid processes but lacks ciliated ending",i
+AUAR,Amphid-associated Unknown Receptor A Right,AB praaappppp,"Neuron, process runs with amphid processes but lacks ciliated ending",i
+AVAL,Anterior Ventral Process A Left,AB alppaaapa,Ventral cord interneuron,i
+AVAR,Anterior Ventral Process A Right,AB alaappapa,Ventral cord interneuron,i
+AVBL,Anterior Ventral Process B Left,AB plpaapaap,Ventral cord interneuron,i
+AVBR,Anterior Ventral Process B Right,AB prpaapaap,Ventral cord interneuron,i
+AVDL,Anterior Ventral Process D Left,AB alaaapalr,Ventral cord interneuron,i
+AVDR,Anterior Ventral Process D Right,AB alaaapprl,Ventral cord interneuron,i
+AVEL,Anterior Ventral Process E Left,AB alpppaaaa,"Ventral cord interneuron, like AVD but outputs restricted to anterior cord",i
+AVER,Anterior Ventral Process E Right,AB praaaaaaa,"Ventral cord interneuron, like AVD but outputs restricted to anterior cord",i
+AVFL,Anterior Ventral Process F Left,P1.aaaa/ W.aaa,Interneuron,i
+AVFR,Anterior Ventral Process F Right,P1.aaaa/ W.aaa,Interneuron,i
+AVG,Anterior Ventral Process G,AB prpapppap,Ventral cord interneuron,i
+AVHL,Anterior Ventral Process H Left,AB alapaaaaa,"Neuron, mainly postsynaptic in ventral cord and presynaptic in the ring",i
+AVHR,Anterior Ventral Process H Right,AB alappapaa,"Neuron, mainly postsynaptic in ventral cord and presynaptic in the ring",i
+AVJL,Anterior Ventral Process J Left,AB alapapppa,"Neuron, synapses like AVHL/R",i
+AVJR,Anterior Ventral Process J Right,AB alapppppa,"Neuron, synapses like AVHL/R",i
+AVKL,Anterior Ventral Process K Left,AB plpapapap,Ring and ventral cord interneuron,i
+AVKR,Anterior Ventral Process K Right,AB prpapapap,Ring and ventral cord interneuron,i
+AVL,Anterior Ventral Process L,AB prpappaap,Ring and ventral cord interneuron and an excitatory GABAergic motor neuron for rectal muscles. Few synapses,im
+AVM,Anterior Ventral Microtubule Neuron,QR.paa,"Anterior ventral microtubule cell, touch receptor",s
+AWAL,Amphid Wing Neuron A Left,AB plaapapaa,"Amphid wing cells, neurons having ciliated sheet-like sensory endings closely associated with amphid sheath",s
+AWAR,Amphid Wing Neuron A Right,AB praapapaa,"Amphid wing cells, neurons having ciliated sheet-like sensory endings closely associated with amphid sheath",s
+AWBL,Amphid Wing Neuron B Left,AB alpppppap,"Amphid wing cells, neurons having ciliated sheet-like sensory endings closely associated with amphid sheath",s
+AWBR,Amphid Wing Neuron B Right,AB praaappap,"Amphid wing cells, neurons having ciliated sheet-like sensory endings closely associated with amphid sheath",s
+AWCL,Amphid Wing Neuron C Left,AB plpaaaaap,"Amphid wing cells, neurons having ciliated sheet-like sensory endings closely associated with amphid sheath",s
+AWCR,Amphid Wing Neuron C Right,AB prpaaaaap,"Amphid wing cells, neurons having ciliated sheet-like sensory endings closely associated with amphid sheath",s
+BAGL,BAG-like Dendritic Ending Left,AB alppappap,"Neuron, ciliated ending in head, no supporting cells, associated with ILso",s
+BAGR,BAG-like Dendritic Ending Right,AB arappppap,"Neuron, ciliated ending in head, no supporting cells, associated with ILso",s
+BDUL,"Black Vesicles, Deirid Locale, Unknown Function Left",AB arppaappp,"Neuron, process runs along excretory canal and into ring, unique darkly staining synaptic vesicles",i
+BDUR,"Black Vesicles, Deirid Locale, Unknown Function Right",AB arpppappp,"Neuron, process runs along excretory canal and into ring, unique darkly staining synaptic vesicles",i
+CA1,"C-type Neuron, Anterior Daughter after Division 1",P3.aapa,"Male specific cells, ventral cord, not constructed",im
+CA2,"C-type Neuron, Anterior Daughter after Division 2",P4.aapa,"Male specific cells, ventral cord, not constructed",im
+CA3,"C-type Neuron, Anterior Daughter after Division 3",P5.aapa,"Male specific cells, ventral cord, not constructed",im
+CA4,"C-type Neuron, Anterior Daughter after Division 4",P6.aapa,"Male specific neuron, ventral cord, innervates dorsal muscles",im
+CA5,"C-type Neuron, Anterior Daughter after Division 5",P7.aapa,"Male specific neuron, ventral cord, innervates dorsal muscles",im
+CA6,"C-type Neuron, Anterior Daughter after Division 6",P8.aapa,"Male specific neuron, ventral cord, innervates dorsal muscles",im
+CA7,"C-type Neuron, Anterior Daughter after Division 7",P9.aapa,"Male specific neuron, ventral cord, innervates dorsal muscles",im
+CA8,"C-type Neuron, Anterior Daughter after Division 8",P10.aapa,"Male specific cell, ventral cord, neuron-like but lacks synapses",im
+CA9,"C-type Neuron, Anterior Daughter after Division 9",P11.aapa,"Male specific cell, ventral cord, neuron-like but lacks synapses",im
+CANL,Excretory CANal-associated Neuron Left,AB alapaaapa,"Process runs along excretory canal, no synapses, essential for survival",u
+CANR,Excretory CANal-associated Neuron Right,AB alappappa,"Process runs along excretory canal, no synapses, essential for survival",u
+CEMDL,CEphalic Male Sensory Neuron Dorsal Left,AB plaaaaaap,"Male specific cephalic neurons (programmed cell death in hermaphrodite embryo) open to outside, possible function in male chemotaxis toward hermaphrodite",s
+CEMDR,CEphalic Male Sensory Neuron Dorsal Right,AB arpapaaap,"Male specific cephalic neurons (programmed cell death in hermaphrodite embryo) open to outside, possible function in male chemotaxis toward hermaphrodite",s
+CEMVL,CEphalic Male Sensory Neuron Ventral Left,AB plpaapapp,"Male specific cephalic neurons (programmed cell death in hermaphrodite embryo) open to outside, possible function in male chemotaxis toward hermaphrodite",s
+CEMVR,CEphalic Male Sensory Neuron Ventral Right,AB prpaapapp,"Male specific cephalic neurons (programmed cell death in hermaphrodite embryo) open to outside, possible function in male chemotaxis toward hermaphrodite",s
+CEPDL,CEPhalic Sensory Neuron Dorsal Left,AB plaaaaappa,"Cephalic neurons, contain dopamine",s
+CEPDR,CEPhalic Sensory Neuron Dorsal Right,AB arpapaappa,"Cephalic neurons, contain dopamine",s
+CEPVL,CEPhalic Sensory Neuron Ventral Left,AB plpaappppa,"Cephalic neurons, contain dopamine",s
+CEPVR,CEPhalic Sensory Neuron Ventral Right,AB prpaappppa,"Cephalic neurons, contain dopamine",s
+CP0,"C-type Neuron, Posterior Daughter after Division 0",P2.aap,Male specific neuron in ventral cord,im
+CP1,"C-type Neuron, Posterior Daughter after Division 1",P3.aapp,Male specific neuron in ventral cord,im
+CP2,"C-type Neuron, Posterior Daughter after Division 2",P4.aapp,Male specific neuron in ventral cord,im
+CP3,"C-type Neuron, Posterior Daughter after Division 3",P5.aapp,Male specific neuron in ventral cord,im
+CP4,"C-type Neuron, Posterior Daughter after Division 4",P6.aapp,Male specific motor neuron in ventral cord,im
+CP5,"C-type Neuron, Posterior Daughter after Division 5",P7.aapp,Male specific motor neuron in ventral cord,im
+CP6,"C-type Neuron, Posterior Daughter after Division 6",P8.aapp,Male specific motor neuron in ventral cord,im
+CP7,"C-type Neuron, Posterior Daughter after Division 7",P9.aapp,Male specific motor neuron in ventral cord,i
+CP8,"C-type Neuron, Posterior Daughter after Division 8",P10.aapp,"Male specific interneuron, projects into preanal ganglion",i
+CP9,"C-type Neuron, Posterior Daughter after Division 9",P11.aapp,"Male specific interneuron, projects into preanal ganglion",i
+DA1,Dorsal A-type Motor Neuron 1,AB prppapaap,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA2,Dorsal A-type Motor Neuron 2,AB plppapapa,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA3,Dorsal A-type Motor Neuron 3,AB prppapapa,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA4,Dorsal A-type Motor Neuron 4,AB plppapapp,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA5,Dorsal A-type Motor Neuron 5,AB prppapapp,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA6,Dorsal A-type Motor Neuron 6,AB plpppaaap,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA7,Dorsal A-type Motor Neuron 7,AB prpppaaap,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA8,Dorsal A-type Motor Neuron 8,AB prpapappp,"Ventral cord motor neurons, innervate dorsal muscles",m
+DA9,Dorsal A-type Motor Neuron 9,AB plpppaaaa,"Ventral cord motor neurons, innervate dorsal muscles",m
+DB1/3,Dorsal B-type Motor Neuron 1/3,AB plpaaaapp,"Ventral cord motor neurons, innervate dorsal muscles, reciprocal inhibitor",ms
+DB2,Dorsal B-type Motor Neuron 2,AB arappappa,"Ventral cord motor neurons, innervate dorsal muscles, reciprocal inhibitor",ms
+DB3/1,Dorsal B-type Motor Neuron 3/1,AB prpaaaapp,"Ventral cord motor neurons, innervate dorsal muscles, reciprocal inhibitor",ms
+DB4,Dorsal B-type Motor Neuron 4,AB prpappapp,"Ventral cord motor neurons, innervate dorsal muscles, reciprocal inhibitor",ms
+DB5,Dorsal B-type Motor Neuron 5,AB plpapappp,"Ventral cord motor neurons, innervate dorsal muscles, reciprocal inhibitor",ms
+DB6,Dorsal B-type Motor Neuron 6,AB plppaappp,"Ventral cord motor neurons, innervate dorsal muscles, reciprocal inhibitor",ms
+DB7,Dorsal B-type Motor Neuron 7,AB prppaappp,"Ventral cord motor neurons, innervate dorsal muscles, reciprocal inhibitor",ms
+DD1,Dorsal D-type Motor Neuron 1,AB plppappap,"Ventral cord motor neurons, reciprocal inhibitors, change synaptic pattern during L1",m
+DD2,Dorsal D-type Motor Neuron 2,AB prppappap,"Ventral cord motor neurons, reciprocal inhibitors, change synaptic pattern during L1",m
+DD3,Dorsal D-type Motor Neuron 3,AB plppapppa,"Ventral cord motor neurons, reciprocal inhibitors, change synaptic pattern during L1",m
+DD4,Dorsal D-type Motor Neuron 4,AB prppapppa,"Ventral cord motor neurons, reciprocal inhibitors, change synaptic pattern during L1",m
+DD5,Dorsal D-type Motor Neuron 5,AB plppapppp,"Ventral cord motor neurons, reciprocal inhibitors, change synaptic pattern during L1",m
+DD6,Dorsal D-type Motor Neuron 6,AB prppapppp,"Ventral cord motor neurons, reciprocal inhibitors, change synaptic pattern during L1",m
+DVA,Dorsorectal Ganglion Ventral Process A,AB prppppapp,"Ring interneurons, cell bodies in dorsorectal ganglion",is
+DVB,Dorsorectal Ganglion Ventral Process B,K.p,An excitatory GABAergic motor neuron/interneuron located in dorso-rectal ganglion. Innervates rectal muscles,im
+DVC,Dorsorectal Ganglion Ventral Process C,C aapaa,"Ring interneurons, cell bodies in dorsorectal ganglion",i
+DVE,Dorsorectal Ventral Process E,B.ppap,"Male specific interneuron, cell body in dorsorectal ganglion",i
+DVF,Dorsorectal Ventral Process F,B.ppppa,"Male specific interneuron, cell body in dorsorectal ganglion",i
+DX1/2,Dorsorectal Interneuron X 1/2,F.lvda,"Male specific interneuron, cell body in dorsorectal ganglion",i
+DX1/2,Dorsorectal Interneuron X 1/2,F.rvda,"Male specific interneuron, cell body in dorsorectal ganglion",i
+DX3/4,Dorsorectal Interneuron X 3/4,U.laa,"Male specific interneuron, cell body in pre-anal ganglion",i
+DX3/4,Dorsorectal Interneuron X 3/4,U.raa,"Male specific interneuron, cell body in pre-anal ganglion",i
+EF1/2,E or F Lineage Neuron 1/2,F.lvda,"Male specific interneuron, cell body in dorsorectal ganglion",i
+EF1/2,E or F Lineage Neuron 1/2,F.rvda,"Male specific interneuron, cell body in dorsorectal ganglion",i
+EF3/4,E or F Lineage Neuron 3/4,U.lap,"Male specific interneuron, cell body in preanal ganglion, synaptic inputs from ray neurons",i
+EF3/4,E or F Lineage Neuron 3/4,U.rap,"Male specific interneuron, cell body in preanal ganglion, synaptic inputs from ray neurons",i
+FLPL,FLaP-like Dendritic Ending Left,AB plapaaapad,"Neuron, ciliated ending in head, no supporting cells, associated with ILso",s
+FLPR,FLaP-like Dendritic Ending Right,AB prapaaapad,"Neuron, ciliated ending in head, no supporting cells, associated with ILso",s
+HOA,HOok Neuron A,P10.pppa,"Male specific neuron, sensory ending in male hook sensillum, cell body in pre-anal ganglion",s
+HOB,HOok Neuron B,P10.ppap,"Male specific neuron, sensory ending in male hook sensillum, cell body in pre-anal ganglion",s
+HSNL,Hermaphrodite-Specific Neuron Left,AB plapppappa,"Hermaphrodite specific motor neurons (die in male embryo), innervate vulval muscles, serotonergic",m
+HSNR,Hermaphrodite-Specific Neuron Right,AB prapppappa,"Hermaphrodite specific motor neurons (die in male embryo), innervate vulval muscles, serotonergic",m
+I1L,Interneuron 1 (pharynx) Left,AB alpapppaa,"Pharyngeal interneurons: ant sensory, input from RIP",i
+I1R,Interneuron 1 (pharynx) Right,AB arapappaa,"Pharyngeal interneurons: ant sensory, input from RIP",i
+I2L,Interneuron 2 (pharynx) Left,AB alpappaapa,"Pharyngeal interneurons, ant sensory",i
+I2R,Interneuron 2 (pharynx) Right,AB arapapaapa,"Pharyngeal interneurons, ant sensory",i
+I3,Interneuron 3 (pharynx),MS aaaaapaa,"Pharyngeal interneuron, ant sensory",i
+I4,Interneuron 4 (pharynx),MS aaaapaa,Pharyngeal interneuron,i
+I5,Interneuron 5  (pharynx),AB arapapapp,"Pharyngeal interneuron, post sensory",i
+I6,Interneuron 6  (pharynx),MS paaapaa,"Pharyngeal interneuron, post sensory",i
+IL1DL,Inner Labial 1 Dorsal Left,AB alapappaaa,Inner labial neuron,p
+IL1DR,Inner Labial 1 Dorsal Right,AB alappppaaa,Inner labial neuron,p
+IL1L,Inner Labial 1 Left,AB alapaappaa,Inner labial neuron,p
+IL1R,Inner Labial 1 Right,AB alaappppaa,Inner labial neuron,p
+IL1VL,Inner Labial 1 Ventral Left,AB alppapppaa,Inner labial neuron,p
+IL1VR,Inner Labial 1 Ventral Right,AB arapppppaa,Inner labial neuron,p
+IL2DL,Inner Labial 2 Dorsal Left,AB alapappap,Inner labial neuron,s
+IL2DR,Inner Labial 2 Dorsal Right,AB alappppap,Inner labial neuron,s
+IL2L,Inner Labial 2 Left,AB alapaappp,Inner labial neuron,s
+IL2R,Inner Labial 2 Right,AB alaappppp,Inner labial neuron,s
+IL2VL,Inner Labial 2 Ventral Left,AB alppapppp,Inner labial neuron,s
+IL2VR,Inner Labial 2 Ventral Right,AB arapppppp,Inner labial neuron,s
+LUAL,LUmbar Ganglion A Left,AB plpppaapap,"Interneuron, short process in post ventral cord",i
+LUAR,LUmbar Ganglion A Right,AB prpppaapap,"Interneuron, short process in post ventral cord",i
+M1,Motor Neuron 1 (pharynx),MS paapaaa,Pharyngeal motorneuron,m
+M2L,Motor Neuron 2  (pharynx) Left,AB araapappa,Pharyngeal motorneurons,m
+M2R,Motor Neuron 2  (pharynx) Right,AB araappppa,Pharyngeal motorneurons,m
+M3L,Motor Neuron 3 (pharynx) Left,AB araapappp,Pharyngeal sensory-motorneurons,m
+M3R,Motor Neuron 3 (pharynx) Right,AB araappppp,Pharyngeal sensory-motorneurons,m
+M4,Motor Neuron 4 (pharynx),MS paaaaaa,Pharyngeal motorneuron,m
+M5,Motor Neuron 5 (pharynx),MS paaapap,Pharyngeal motorneuron,m
+MCL,Marginal Cell Neuron (pharynx) Left,AB alpaaappp,Pharyngeal neurons that synapse onto marginal cells,m
+MCR,Marginal Cell Neuron (pharynx) Right,AB arapaappp,Pharyngeal neurons that synapse onto marginal cells,m
+MCML,Mystery Cell of the Male Left,AmsoL,Male specific interneuron,i
+MCMR,Mystery Cell of the Male Right,AmsoR,Male specific interneuron,i
+MI,Motor/Interneuron (pharynx),AB araappaaa,Pharyngeal motor neuron/interneuron,im
+NSML,NeuroSecretory Motor Neuron (pharynx) Left,AB araapapaav,"Pharyngeal neurosecretory motorneuron, contain serotonin",ms
+NSMR,NeuroSecretory Motor Neuron (pharynx) Right,AB araapppaav,"Pharyngeal neurosecretory motorneuron, contain serotonin",ms
+OLLL,Outer Labial Lateral Dendrite Left,AB alppppapaa,Lateral outer labial neurons,s
+OLLR,Outer Labial Lateral Dendrite Right,AB praaapapaa,Lateral outer labial neurons,s
+OLQDL,Outer Labial Quadrant Dendrite  Dorsal Left,AB alapapapaa,Quadrant outer labial neuron,p
+OLQDR,Outer Labial Quadrant Dendrite    Dorsal Right,AB alapppapaa,Quadrant outer labial neuron,p
+OLQVL,Outer Labial Quadrant Dendrite Ventral Left,AB plpaaappaa,Quadrant outer labial neuron,p
+OLQVR,Outer Labial Quadrant Dendrite  Ventral Right,AB prpaaappaa,Quadrant outer labial neuron,p
+PCAL,PostCloacal Sensilla Neuron A Left,Y.plppd,"Male specific sensory-motor neuron, sensory ending in male postcloacal sensilla, cell body in left cloacal ganglion",ms
+PCAR,PostCloacal Sensilla Neuron A Right,Y.prppd,"Male specific sensory-motor neuron, sensory ending in male postcloacal sensilla, cell body in right cloacal ganglion",ms
+PCBL,PostCloacal Sensilla Neuron B Left,Y.plpa,"Male specific sensory-motor neuron, sensory ending in male postcloacal sensilla, cell body in left cloacal ganglion",ms
+PCBR,PostCloacal Sensilla Neuron B Right,Y.prpa,"Male specific sensory-motor neuron, sensory ending in male postcloacal sensilla, cell body in right cloacal ganglion",ms
+PCCL,PostCloacal Sensilla Neuron C Left,B.arpaaa,"Male specific sensory-motor neuron, sensory ending in male postcloacal sensilla, cell body in left cloacal ganglion",ms
+PCCR,PostCloacal Sensilla Neuron C Right,B.alpaaa,"Male specific sensory-motor neuron, sensory ending in male postcloacal sensilla, cell body in right cloacal ganglion",ms
+PDA,Preanal Cell Body Dorsal Axon A,AB prpppaaaa,"Motor neuron, process in dorsal cord, same as Y cell in hermaphrodite, Y.a in male",m
+PDB,Preanal Cell Body Dorsal Axon B,P12.apa,"Motor neuron, process in dorsal cord, cell body in pre-anal ganglion",m
+PDC,Preanal Cell with Dorsal Process C,P11.papa,"Male specific interneuron, pre-anal ganglion",im
+PDEL,Posterior DEirid Left,V5L.paaa,"Neuron, dopaminergic of postderid sensillum",s
+PDER,Posterior DEirid Right,V5R.paaa,"Neuron, dopaminergic of postderid sensillum",s
+PGA,Preanal Ganglion Cell A,P11.papp,"Male specific interneuron, pre-anal ganglion",i
+PHAL,PHasmid Neuron A Left,AB plpppaapp,"Phasmid neurons, chemosensory",s
+PHAR,PHasmid Neuron A Right,AB prpppaapp,"Phasmid neurons, chemosensory",s
+PHBL,PHasmid Neuron B Left,AB plapppappp,"Phasmid neurons, chemosensory",s
+PHBR,PHasmid Neuron B Right,AB prapppappp,"Phasmid neurons, chemosensory",s
+PHCL,PHasmid Neuron C Left,TL.pppaa,"Neuron, striated rootlet in male, possibly sensory in tail spike",s
+PHCR,PHasmid Neuron C Right,TR.pppaa,"Neuron, striated rootlet in male, possibly sensory in tail spike",s
+PHDL,PHasmid Neuron D Left,TL.paa (PHsoL),Male specific sensory neuron,s
+PHDR,PHasmid Neuron D Right,TR.paa (PHsoR),Male specific sensory neuron,s
+PLML,Posterior Lateral Microtubule Neuron Left,AB plapappppaa,"Posterior lateral microtubule cells, touch receptor neurons",s
+PLMR,Posterior Lateral Microtubule Neuron Right,AB prapappppaa,"Posterior lateral microtubule cells, touch receptor neurons",s
+PLNL,Posterior Lateral N Left,TL.pppap,"Interneuron, associated with PLM",is
+PLNR,Posterior Lateral N Right,TR.pppap,"Interneuron, associated with PLM",is
+PQR,Posterior Q-cell Derived Receptor,QL.ap,"Neuron, basal body, not part of a sensillum, projects into preanal ganglion",s
+PVCL,Posterior Ventral Process C Left,AB plpppaapaa,"Ventral cord interneuron, cell body in lumbar ganglion, synapses onto VB and DB motor neurons, formerly called delta",i
+PVCR,Posterior Ventral Process C Right,AB prpppaapaa,"Ventral cord interneuron, cell body in lumbar ganglion, synapses onto VB and DB motor neurons, formerly called delta",i
+PVDL,Posterior Ventral Process D Left,V5L.paapa,"Neuron, lateral process adjacent to excretory canal",s
+PVDR,Posterior Ventral Process D Right,V5R.paapa,"Neuron, lateral process adjacent to excretory canal",s
+PVM,Posterior Ventral Microtubule Neuron,QL.paa,"Posterior ventral microtubule cell, touch receptor",s
+PVNL,Posterior Ventral Process N Left,TL.appp,"Interneuron/motor neuron, post. vent. cord, few synapses",im
+PVNR,Posterior Ventral Process N Right,TR.appp,"Interneuron/motor neuron, post. vent. cord, few synapses",im
+PVPL,Posterior Ventral Process P Left,AB plppppaaa,"Interneuron, cell body in preanal ganglion, projects along ventral cord to nerve ring",i
+PVPR,Posterior Ventral Process P Right,AB prppppaaa,"Interneuron, cell body in preanal ganglion, projects along ventral cord to nerve ring",i
+PVQL,Posterior Ventral Process Q Left,AB plapppaaa,"Interneuron, projects along ventral cord to ring",i
+PVQR,Posterior Ventral Process Q Right,AB prapppaaa,"Interneuron, projects along ventral cord to ring",i
+PVR,Posterior Ventral Process R,C aappa,"Interneuron, projects along ventral cord to ring",i
+PVS,Posterior Ventral Process S,AB prppppaaa,"PVPR interneuron of male, cell body in preanal ganglion, sexually dimorphic connectivity",i
+PVT,Posterior Ventral Process T,AB plpappppa,"Interneuron, projects along ventral cord to ring",i
+PVU,Posterior Ventral Process U,AB plppppaaa,"PVPL interneuron of male, cell body in preanal ganglion, sexually dimorphic connectivity",i
+PVV,Posterior Ventral Process V,P11.paaa,"Male specific motor neuron, pre-anal ganglion",im
+PVWL,Posterior Ventral Process W Left,TL.ppa,"Interneuron, posterior ventral cord, few synapses",i
+PVWR,Posterior Ventral Process W Right,TR.ppa,"Interneuron, posterior ventral cord, few synapses",i
+PVY,Posterior Ventral Process Y,P11.paap,"Male specific interneuron, cell body in pre-anal ganglion",i
+PVX,Posterior Ventral Process X,P12.aap,"Male specific interneuron, cell body in pre-anal ganglion, postsynaptic in ring and ventral cord",im
+PVZ,Posterior Ventral Process Z,P10.ppppa,"Male specific motor neuron, cell body in pre-anal ganglion",im
+R1AL,Ray 1 Neuron A Left,"V5L.pppppaaa, (R1.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R1AR,Ray 1 Neuron A Right,"V5R.pppppaaa, (R1.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R1BL,Ray 1 Neuron B Left,"V5L.pppppapa, (R1.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in left lumbar ganglion",s
+R1BR,Ray 1 Neuron B Right,"V5R.pppppapa, (R1.apaR)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+R2AL,Ray 2 Neuron A Left,"V6L.papapaaa, (R2.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R2AR,Ray 2 Neuron A Right,"V6R.papapaaa, (R2.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R2BL,Ray 2 Neuron B Left,"V6L.papapapa, (R2.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside,cell body in left lumbar ganglion",s
+R2BR,Ray 2 Neuron B Right,"V6R.papapapa, (R2.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+R3AL,Ray 3 Neuron A Left,"V6L.papppaaa, (R3.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R3AR,Ray 3 Neuron A Right,"V6R.papppaaa, (R3.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R3BL,Ray 3 Neuron B Left,"V6L.papppapa, (R3.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in left lumbar ganglion",s
+R3BR,Ray 3 Neuron B Right,"V6R.papppapa, (R3.apaR)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+R4AL,Ray 4 Neuron A Left,"V6L.pppapaaa, (R4.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R4AR,Ray 4 Neuron A Right,"V6R.pppapaaa, (R4.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R4BL,Ray 4 Neuron B Left,"V6L.pppapapa, (R4.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in left lumbar ganglion",s
+R4BR,Ray 4 Neuron B Right,"V6R.pppapapa, (R4.apaR)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+R5AL,Ray 5 Neuron A Left,"V6L.pppppaaa, (R5.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R5AR,Ray 5 Neuron A Right,"V6R.pppppaaa, (R5.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R5BL,Ray 5 Neuron B Left,"V6L.pppppapa, (R5.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in left lumbar ganglion",s
+R5BR,Ray 5 Neuron B Right,"V6R.pppppapa, (R5.apaR)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+R6AL,Ray 6 Neuron A Left,"V6L.ppppaaaa, (R6.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R6AR,Ray 6 Neuron A Right,"V6R.ppppaaaa, (R6.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R6BL,Ray 6 Neuron B Left,"V6L.ppppaapa, (R6.apaL)","Male sensory rays, neuron, not darkly staining nor open to outside, cell body in left lumbar ganglion",s
+R6BR,Ray 6 Neuron B Right,"V6R.ppppaapa, (R6.apaR)","Male sensory rays, neuron, not darkly staining nor open to outside, cell body in right lumbar ganglion",s
+R7AL,Ray 7 Neuron A Left,"TL.apappaaa, (R7.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R7AR,Ray 7 Neuron A Right,"TR.apappaaa, (R7.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R7BL,Ray 7 Neuron B Left,"TL.apappapa, (R7.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in left lumbar ganglion",s
+R7BR,Ray 7 Neuron B Right,"TR.apappapa, (R7.apaR)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+R8AL,Ray 8 Neuron A Left,"TL.appaaaaa, (R8.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R8AR,Ray 8 Neuron A Right,"TR.appaaaaa, (R8.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R8BL,Ray 8 Neuron B Left,"TL.appaaapa, (R8.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in left lumbar ganglion",s
+R8BR,Ray 8 Neuron B Right,"TR.appaaapa, (R8.apaR)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+R9AL,Ray 9 Neuron A Left,"TL.appapaaa, (R9.aaaL)","Male sensory rays, neuron, striated rootlet, cell body in left lumbar ganglion",s
+R9AR,Ray 9 Neuron A Right,"TR.appapaaa, (R9.aaaR)","Male sensory rays, neuron, striated rootlet, cell body in right lumbar ganglion",s
+R9BL,Ray 9 Neuron B Left,"TL.appapapa, (R9.apaL)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in left lumbar ganglion",s
+R9BR,Ray 9 Neuron B Right,"TR.appapapa, (R9.apaR)","Male sensory rays, neuron, darkly staining tip, open to outside, cell body in right lumbar ganglion",s
+RIAL,Ring Interneuron A Left,AB alapaapaa,"Ring interneuron, many synapses",i
+RIAR,Ring Interneuron A Right,AB alaapppaa,"Ring interneuron, many synapses",i
+RIBL,Ring Interneuron B Left,AB plpaappap,Ring interneuron,i
+RIBR,Ring Interneuron B Right,AB prpaappap,Ring interneuron,i
+RICL,Ring Interneuron C Left,AB plppaaaapp,Ring interneuron,i
+RICR,Ring Interneuron C Right,AB prppaaaapp,Ring interneuron,i
+RID,Ring Interneuron D,AB alappaapa,"Ring interneuron, projects along dorsal cord",im
+RIFL,Ring Interneuron F Left,AB plppapaaap,Ring interneuron,i
+RIFR,Ring Interneuron F Right,AB prppapaaap,Ring interneuron,i
+RIGL,Ring Interneuron G Left,AB plppappaa,Ring interneuron,i
+RIGR,Ring Interneuron G Right,AB prppappaa,Ring interneuron,i
+RIH,Ring Interneuron H,AB prpappaaa,Ring interneuron,i
+RIML,Ring Interneuron M Left,AB plppaapap,Ring motor neuron,im
+RIMR,Ring Interneuron M Right,AB prppaapap,Ring motor neuron,im
+RIPL,Ring Interneuron P Left,AB alpapaaaa,"Ring/pharynx interneuron, only direct connection between pharynx and ring",i
+RIPR,Ring Interneuron P Right,AB arappaaaa,"Ring/pharynx interneuron, only direct connection between pharynx and ring",i
+RIR,Ring Interneuron R,AB prpapppaa,Ring interneuron,i
+RIS,Ring Interneuron S,AB prpappapa,Ring interneuron,i
+RIVL,Ring Interneuron V Left,AB plpaapaaa,Ring interneuron,im
+RIVR,Ring Interneuron V Right,AB prpaapaaa,Ring interneuron,im
+RMDDL,Ring Motor Neuron D Dorsal Left,AB alpapapaa,"Ring motor neuron/interneuron, many synapses",m
+RMDDR,Ring Motor Neuron D Dorsal Right,AB arappapaa,"Ring motor neuron/interneuron, many synapses",m
+RMDL,Ring Motor Neuron D Left,AB alpppapad,"Ring motor neuron/interneuron, many synapses",m
+RMDR,Ring Motor Neuron D Right,AB praaaapad,"Ring motor neuron/interneuron, many synapses",m
+RMDVL,Ring Motor Neuron D Ventral Left,AB alppapaaa,"Ring motor neuron/interneuron, many synapses",m
+RMDVR,Ring Motor Neuron D Ventral Right,AB arapppaaa,"Ring motor neuron/interneuron, many synapses",m
+RMED,Ring Motor Neuron E Dorsal,AB alapppaap,Ring motor neuron,m
+RMEL,Ring Motor Neuron E Left,AB alaaaarlp,Ring motor neuron,m
+RMER,Ring Motor Neuron E Right,AB alaaaarrp,Ring motor neuron,m
+RMEV,Ring Motor Neuron E Ventral,AB plpappaaa,Ring motor neuron,m
+RMFL,Ring Motor Neuron F Left,G2.al,Ring motor neuron/interneuron,m
+RMFR,Ring Motor Neuron F Right,G2.ar,Ring motor neuron/interneuron,m
+RMGL,Ring Motor Neuron G Left,AB plapaaapp,Ring interneuron,i
+RMGR,Ring Motor Neuron G Right,AB prapaaapp,Ring interneuron,i
+RMHL,Ring Motor Neuron H Left,G1.l,Ring motor neuron/interneuron,m
+RMHR,Ring Motor Neuron H Right,G1.r,Ring motor neuron/interneuron,m
+SAADL,Sublateral Anterior A Dorsal Left,AB alppapapa,"Ring interneuron, anteriorly projecting process that runs sublaterally",im
+SAADR,Sublateral Anterior A Dorsal Right,AB arapppapa,"Ring interneuron, anteriorly projecting process that runs sublaterally",im
+SAAVL,Sublateral Anterior A Ventral Left,AB plpaaaaaa,"Ring interneuron, anteriorly projecting process that runs sublaterally",im
+SAAVR,Sublateral Anterior A Ventral Right,AB prpaaaaaa,"Ring interneuron, anteriorly projecting process that runs sublaterally",im
+SABD,Sublateral Anterior B Dorsal,AB plppapaap,"Ring interneuron, anteriorly projecting process that runs sublaterally, synapses to anterior body muscles in L1",im
+SABVL,Sublateral Anterior B Ventral Left,AB plppapaaaa,"Ring interneuron, anteriorly projecting process that runs sublaterally, synapses to anterior body muscles in L1",im
+SABVR,Sublateral Anterior B Ventral Right,AB prppapaaaa,"Ring interneuron, anteriorly projecting process that runs sublaterally, synapses to anterior body muscles in L1",im
+SDQL,Sublateral Dorsal Q-cell Derived Left,QL.pap,"Post. lateral interneuron, process projects into ring",is
+SDQR,Sublateral Dorsal Q-cell Derived Right,QR.pap,"Ant. lateral interneuron, process projects into ring",is
+SIADL,Sublateral Interneuron A   Dorsal Left,AB plpapaapa,"Receive a few synapses in the ring, have posteriorly directed processes that run sublaterally",im
+SIADR,Sublateral Interneuron A    Dorsal Right,AB prpapaapa,"Receive a few synapses in the ring, have posteriorly directed processes that run sublaterally",im
+SIAVL,Sublateral Interneuron A Ventral Left,AB plpapappa,"Receive a few synapses in the ring, have posteriorly directed processes that run sublaterally",im
+SIAVR,Sublateral Interneuron A Ventral Right,AB prpapappa,"Receive a few synapses in the ring, have posteriorly directed processes that run sublaterally",im
+SIBDL,Sublateral Interneuron B Dorsal Left,AB plppaaaaa,Similar to SIA,im
+SIBDR,Sublateral Interneuron B Dorsal Right,AB prppaaaaa,Similar to SIA,im
+SIBVL,Sublateral Interneuron B Ventral Left,AB plpapaapp,Similar to SIA,im
+SIBVR,Sublateral Interneuron B Ventral Right,AB prpapaapp,Similar to SIA,im
+SMBDL,Sublateral Motor Neuron B Dorsal Left,AB alpapapapp,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SMBDR,Sublateral Motor Neuron B Dorsal Right,AB arappapapp,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SMBVL,Sublateral Motor Neuron B Ventral Left,AB alpapappp,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SMBVR,Sublateral Motor Neuron B Ventral Right,AB arappappp,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SMDDL,Sublateral Motor Neuron D Dorsal Left,AB plpapaaaa,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SMDDR,Sublateral Motor Neuron D Dorsal Right,AB prpapaaaa,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SMDVL,Sublateral Motor Neuron D Ventral   Left,AB alppappaa,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SMDVR,Sublateral Motor Neuron D Ventral Right,AB arappppaa,"Ring motor neuron/interneuron, has a posteriorly direct ed process that runs sublaterally",m
+SPCL,SPicule Neuron C Left,B.alpaap,"Male specific sensory/motor neuron, innervates spicule protractor muscle, cell body in left cloacal ganglion",ms
+SPCR,SPicule Neuron C Right,B.arpaap,"Male specific sensory/motor neuron, innervates spicule protractor muscle, cell body in right cloacal ganglion",ms
+SPDL,SPicule Neuron D Left,B.alpapaa,"Male specific sensory neuron of male copulatory spicules, ciliated, open to outside at tip of spicule, cell body in left cloacal ganglion",ms
+SPDR,SPicule Neuron D Right,B.arpapaa,"Male specific sensory neuron of male copulatory spicules, ciliated, open to outside at tip of spicule, cell body in right cloacal ganglion",ms
+SPVL,SPicule Neuron V Left,B.al/raalda,"Male specific sensory neuron of male copulatory spicules, ciliated, open to outside at tip of spicule, cell body in left cloacal ganglion",s
+SPVR,SPicule Neuron V Right,B.al/raarda,"Male specific sensory neuron of male copulatory spicules, ciliated, open to outside at tip of spicule, cell body in right cloacal ganglion",s
+URADL,"Unknown Receptor, not Ciliated A   Dorsal Left",AB plaaaaaaa,Ring motor neuron,m
+URADR,"Unknown Receptor, not Ciliated A   Dorsal Right",AB arpapaaaa,Ring motor neuron,m
+URAVL,"Unknown Receptor, not Ciliated A Ventral Left",AB plpaaapaa,Ring motor neuron,m
+URAVR,"Unknown Receptor, not Ciliated A Ventral Right",AB prpaaapaa,Ring motor neuron,m
+URBL,"Unknown Receptor, not Ciliated B Left",AB plaapaapa,"Neuron, presynaptic in ring, ending in head",i
+URBR,"Unknown Receptor, not Ciliated B Right",AB praapaapa,"Neuron, presynaptic in ring, ending in head",i
+URXL,"Unknown Receptor, not Ciliated X Left",AB plaaaaappp,Ring interneuron,is
+URXR,"Unknown Receptor, not Ciliated X Right",AB arpapaappp,Ring interneuron,is
+URYDL,"Unknown Receptor, not Ciliated Y  Dorsal Left",AB alapapapp,"Neuron, presynaptic in ring, ending in head",s
+URYDR,"Unknown Receptor, not Ciliated Y  Dorsal Right",AB alapppapp,"Neuron, presynaptic in ring, ending in head",s
+URYVL,"Unknown Receptor, not Ciliated Y Ventral Left",AB plpaaappp,"Neuron, presynaptic in ring, ending in head",s
+URYVR,"Unknown Receptor, not Ciliated Y Ventral Right",AB prpaaappp,"Neuron, presynaptic in ring, ending in head",s
+VA1,Ventral A-type Motor Neuron 1,W.pa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA2,Ventral A-type Motor Neuron 2,P2.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA3,Ventral A-type Motor Neuron 3,P3.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA4,Ventral A-type Motor Neuron 4,P4.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA5,Ventral A-type Motor Neuron 5,P5.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA6,Ventral A-type Motor Neuron 6,P6.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA7,Ventral A-type Motor Neuron 7,P7.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA8,Ventral A-type Motor Neuron 8,P8.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA9,Ventral A-type Motor Neuron 9,P9.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA10,Ventral A-type Motor Neuron 10,P10.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA11,Ventral A-type Motor Neuron 11,P11.aaaa,"Ventral cord motor neuron, innervates vent. body muscles",m
+VA12,Ventral A-type Motor Neuron 12,P12.aaaa,"Ventral cord motor neuron, innervates vent. body muscles, but also interneuron in preanal ganglion",m
+VB1,Ventral B-type Motor Neuron 1,P1.aaap,"Ventral cord motor neuron, innervates vent. body muscles, also interneuron in ring",ms
+VB2,Ventral B-type Motor Neuron 2,W.aap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB3,Ventral B-type Motor Neuron 3,P2.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB4,Ventral B-type Motor Neuron 4,P3.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB5,Ventral B-type Motor Neuron 5,P4.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB6,Ventral B-type Motor Neuron 6,P5.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB7,Ventral B-type Motor Neuron 7,P6.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB8,Ventral B-type Motor Neuron 8,P7.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB9,Ventral B-type Motor Neuron 9,P8.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB10,Ventral B-type Motor Neuron 10,P9.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VB11,Ventral B-type Motor Neuron 11,P10.aaap,"Ventral cord motor neuron, innervates vent. body muscles",ms
+VC1,Ventral C-type Motor Neuron 1,P3.aap,Hermaphrodite specific ventral cord motor neuron innervates vulval muscles and ventral body muscles,m
+VC2,Ventral C-type Motor Neuron 2,P4.aap,Hermaphrodite specific ventral cord motor neuron innervates vulval muscles and ventral body muscles,m
+VC3,Ventral C-type Motor Neuron 3,P5.aap,Hermaphrodite specific ventral cord motor neuron innervates vulval muscles and ventral body muscles,m
+VC4,Ventral C-type Motor Neuron 4,P6.aap,Hermaphrodite specific ventral cord motor neuron innervates vulval muscles and ventral body muscles,m
+VC5,Ventral C-type Motor Neuron 5,P7.aap,Hermaphrodite specific ventral cord motor neuron innervates vulval muscles and ventral body muscles,m
+VC6,Ventral C-type Motor Neuron 6,P8.aap,Hermaphrodite specific ventral cord motor neuron innervates vulval muscles and ventral body muscles,m
+VD1,Ventral D-type Motor Neuron 1,W.pp,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD2,Ventral D-type Motor Neuron 2,P1.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD3,Ventral D-type Motor Neuron 3,P2.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD4,Ventral D-type Motor Neuron 4,P3.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD5,Ventral D-type Motor Neuron 5,P4.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD6,Ventral D-type Motor Neuron 6,P5.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD7,Ventral D-type Motor Neuron 7,P6.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD8,Ventral D-type Motor Neuron 8,P7.app,"Ventralcord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD9,Ventral D-type Motor Neuron 9,P8.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD10,Ventral D-type Motor Neuron 10,P9.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD11,Ventral D-type Motor Neuron 11,P10.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD12,Ventral D-type Motor Neuron 12,P11.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
+VD13,Ventral D-type Motor Neuron 13,P12.app,"Ventral cord motor neuron, innervates vent body muscles, reciprocal inhibitor",m
