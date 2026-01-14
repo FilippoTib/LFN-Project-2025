@@ -9,14 +9,13 @@ Understanding which neurons are the most influential, identifying common topolog
 - P. De Benetti  
 - H. Serain  
 - F. Tiberio
-- 
 
 ---
 
 ## Setup and Execution
 
-Before running the project, it is necessary to create and activate a Python virtual environment.  
-All required Python libraries are imported and documented directly within the Jupyter notebooks.
+Before running the project, it is recommended to create and activate a Python virtual environment.  
+All required Python libraries are installed and imported directly within the Jupyter notebooks.
 
 ```bash
 python -m venv venv
